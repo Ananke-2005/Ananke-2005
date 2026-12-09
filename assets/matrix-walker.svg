@@ -4,7 +4,7 @@
   <defs>
     <filter id="mono" x="-20%" y="-20%" width="140%" height="140%">
       <feColorMatrix type="saturate" values="0"/>
-      <feComponentTransfer><feFuncR type="linear" slope="1.12" intercept="-0.06"/><feFuncG type="linear" slope="1.12" intercept="-0.06"/><feFuncB type="linear" slope="1.12" intercept="-0.06"/></feComponentTransfer>
+      
     </filter>
     <clipPath id="headClip"><rect x="420" y="112" width="120" height="120"/></clipPath>
     <pattern id="scanlines" width="6" height="6" patternUnits="userSpaceOnUse">
