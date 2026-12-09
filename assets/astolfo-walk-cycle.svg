@@ -21,11 +21,11 @@
   <path d="M80 354H880" stroke="#fff" stroke-width="3"/>
   <path d="M100 366H860" stroke="#fff" stroke-width="1" stroke-dasharray="3 12" opacity=".65"/>
   <rect x="340" y="34" width="280" height="320" rx="8" fill="#000" stroke="#fff" stroke-width="3"/>
-  <svg x="340" y="34" width="280" height="320" viewBox="0 0 299 512" preserveAspectRatio="xMidYMid meet" overflow="hidden">
-    <image href="https://raw.githubusercontent.com/Ananke-2005/Ananke-2005/main/assets/exec-7417245d-de9b-485b-90fb-4887c3d38844.png" x="0" y="0" width="2392" height="512" preserveAspectRatio="none">
-      <animate attributeName="x" values="0;-299;-598;-897;-1196;-1495;-1794;-2093" dur="1.12s" calcMode="discrete" repeatCount="indefinite"/>
+  <g clip-path="url(#spriteWindow)">
+    <image href="https://raw.githubusercontent.com/Ananke-2005/Ananke-2005/main/assets/exec-7417245d-de9b-485b-90fb-4887c3d38844.png" x="340" y="-45" width="2392" height="512" preserveAspectRatio="none">
+      <animate attributeName="x" values="340;41;-258;-557;-856;-1155;-1454;-1753" dur="1.12s" calcMode="discrete" repeatCount="indefinite"/>
     </image>
-  </svg>
+  </g>
   <rect x="340" y="34" width="280" height="320" rx="8" fill="url(#scanlines)" opacity=".10"/>
   <rect x="390" y="370" width="180" height="24" rx="3" fill="#000" stroke="#fff"/>
   <text x="480" y="387" text-anchor="middle" fill="#fff" font-family="Consolas, 'Courier New', monospace" font-size="13">ASTOLFO // WALK CYCLE</text>
