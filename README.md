@@ -1,41 +1,42 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Ananke-2005/Ananke-2005/main/assets/anankebot-error.svg" alt="Playful Windows-style AnankeBot.exe diagnostic" width="900">
+  <img src="https://raw.githubusercontent.com/Ananke-2005/Ananke-2005/main/assets/matrix-avatar.svg" alt="Animated monochrome Matrix binary rain with Ananke's avatar character" width="900">
 
   <h1>Hi, I’m Ananke 👋</h1>
 
-  <p><strong>Python + Rust maniac · AI agent swarm tinkerer · professional over-engineerer for fun</strong></p>
+  <p><strong>Python + Rust maniac · AI agent swarm tinkerer · Matrix mode: online</strong></p>
 
   <p>
     <code>python</code>
     <code>rust</code>
     <code>agents</code>
     <code>automation</code>
-    <code>curiosity</code>
+    <code>binary rain</code>
   </p>
 </div>
 
-## Current status
+## Signal detected
 
-- **Python mode** — building agents, orchestration loops, automation, and bots that can collaborate.
-- **Rust mode** — making fast, reliable tools and giving ambitious experiments solid foundations.
-- **Swarm mode** — letting a small crowd of AI agents plan, delegate, disagree, and see what happens.
-- **Seriousness level** — intentionally low. The code still has to work.
+I like building things that are useful, slightly overengineered, and entertaining enough to keep running at 2 a.m.
 
-## Things I like building
+- **Python** for AI agents, orchestration, automation, and swarm experiments.
+- **Rust** for fast systems, tools, and foundations that can survive the swarm.
+- **Matrix energy** for the aesthetic, the terminal glow, and the moving binary.
 
-- AI agent experiments that feel a little too alive.
-- Rust systems and tooling with Python controlling the interesting parts.
-- CRM and commerce tools for leads, follow-ups, and product catalogs.
-- Small prototypes that teach me something before they become “a platform.”
+## Current experiments
+
+- AI agent swarms that plan, delegate, disagree, and collaborate.
+- Rust tools with Python driving the interesting parts.
+- CRM and commerce software for leads, follow-ups, and product catalogs.
+- Small prototypes that teach me something before anyone calls them “a platform.”
 
 ## Open source
 
 [Cicada · 知了](https://github.com/Ananke-2005/cicada) is my fork of [wquguru/cicada](https://github.com/wquguru/cicada), a cross-platform app for live subtitles, interpreting, and meeting notes.
 
-## Operating principle
+## Runtime philosophy
 
 > Make it useful. Make it weird. Keep the swarm supervised-ish.
 
 <div align="center">
-  <sub>If it involves Python, Rust, agents, automation, or an unnecessary amount of curiosity, I’m probably interested.</sub>
+  <sub>Curiosity online · seriousness optional · username and avatar unchanged</sub>
 </div>
