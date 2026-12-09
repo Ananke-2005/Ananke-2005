@@ -14,7 +14,7 @@
 
 <br />
 
-<img src="https://raw.githubusercontent.com/Ananke-2005/Ananke-2005/main/assets/astolfo-matrix.gif" width="100%" alt="Animated monochrome Astolfo walking through Matrix binary rain" />
+<img src="https://raw.githubusercontent.com/Ananke-2005/Ananke-2005/main/assets/astolfo-matrix-slow.gif" width="100%" alt="Animated monochrome Astolfo walking through Matrix binary rain" />
 
 <br />
 
