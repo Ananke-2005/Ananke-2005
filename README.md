@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Ananke-2005/Ananke-2005/main/assets/matrix-walker.svg" alt="Animated monochrome pixel character walking through Matrix binary rain" width="900">
+  <img src="https://raw.githubusercontent.com/Ananke-2005/Ananke-2005/main/assets/astolfo-matrix-walker.svg" alt="Animated monochrome Astolfo pixel character walking through Matrix binary rain" width="900">
 
   <h1>Hi, I’m Ananke 👋</h1>
 
