@@ -1,12 +1,18 @@
-# Hi, I’m Ananke
+# Hey, I’m Ananke 👋
 
-I build with Rust and TypeScript, with a focus on AI agents, workflow automation, and tools for small businesses in Nepal.
+I’m a **Python and Rust maniac** who likes building weird, useful things for fun.
 
-## What I’m working on
+I’m especially interested in unleashing **AI agent swarms**: little Python bots that plan, delegate, argue, collaborate, and occasionally surprise me with a better idea. Rust is where I go when I want speed, control, and an excuse to overengineer the fun parts.
 
-- **CRM and commerce tools** for managing leads, following up with customers, and keeping product catalogs organized. I’m building the CRM with Rust and Leptos.
-- **AI agents and automation** for breaking everyday tasks into steps that can be reviewed and repeated.
+## What I’m into
+
+- **Python AI experiments** — agents, automation, orchestration, and swarm-style bots.
+- **Rust systems and tooling** — fast, reliable building blocks for ambitious experiments.
+- **CRM and commerce tools** — practical software for leads, follow-ups, and product catalogs, including a Rust + Leptos CRM project.
+- **Shipping small experiments** — serious about learning and making things, unserious about pretending every prototype is a startup.
 
 ## Open source
 
 [Cicada · 知了](https://github.com/Ananke-2005/cicada) is my fork of [wquguru/cicada](https://github.com/wquguru/cicada), a cross-platform app for live subtitles, interpreting, and meeting notes.
+
+If it involves Python, Rust, agents, automation, or a slightly unnecessary amount of curiosity, I’m probably interested.
