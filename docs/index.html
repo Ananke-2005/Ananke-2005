@@ -33,6 +33,15 @@
       max-width: 34%;
       object-fit: contain;
       image-rendering: pixelated;
+      transform-origin: 50% 92%;
+      animation: astolfo-greeting 3s ease-in-out infinite;
+    }
+    @keyframes astolfo-greeting {
+      0%, 100% { transform: translate(0, 0) rotate(0deg); }
+      18% { transform: translate(2px, -3px) rotate(1deg); }
+      38% { transform: translate(4px, -10px) rotate(2.6deg); }
+      58% { transform: translate(-2px, -5px) rotate(-1.5deg); }
+      78% { transform: translate(-4px, -1px) rotate(-2.4deg); }
     }
     .bubble {
       position: absolute;
@@ -74,7 +83,7 @@
       .bubble::after { left: 15px; bottom: -13px; width: 19px; height: 19px; border-width: 2px; }
     }
     @media (prefers-reduced-motion: reduce) {
-      .bubble { animation: none; }
+      .astolfo, .bubble { animation: none; }
     }
   </style>
 </head>
