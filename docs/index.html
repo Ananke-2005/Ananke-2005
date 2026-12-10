@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Astolfo says hello</title>
+  <style>
+    :root { color-scheme: dark; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100svh;
+      display: grid;
+      place-items: center;
+      background: #111216;
+      padding: 18px;
+    }
+    .scene {
+      position: relative;
+      width: min(100%, 1200px);
+      aspect-ratio: 1200 / 650;
+      overflow: hidden;
+      background: #27282e url("./room.png") center / cover no-repeat;
+      image-rendering: pixelated;
+    }
+    .astolfo {
+      position: absolute;
+      left: 26.7%;
+      bottom: 9.2%;
+      height: 72.3%;
+      width: auto;
+      max-width: 34%;
+      object-fit: contain;
+      image-rendering: pixelated;
+    }
+    .bubble {
+      position: absolute;
+      left: 46.7%;
+      top: 27.4%;
+      max-width: 44%;
+      padding: clamp(10px, 2.2vw, 28px) clamp(18px, 4vw, 52px);
+      border: 3px solid #38383c;
+      border-radius: 22px;
+      background: #f1efe8;
+      color: #26262a;
+      font: 700 clamp(18px, 4.1vw, 44px)/1.1 Consolas, "Courier New", monospace;
+      text-align: center;
+      white-space: nowrap;
+      box-shadow: 0 5px 0 rgba(0,0,0,.22);
+      animation: appear .45s ease-out both;
+    }
+    .bubble::after {
+      content: "";
+      position: absolute;
+      left: 24px;
+      bottom: -17px;
+      width: 25px;
+      height: 25px;
+      background: #f1efe8;
+      border-left: 3px solid #38383c;
+      border-bottom: 3px solid #38383c;
+      transform: skew(-24deg) rotate(-22deg);
+    }
+    @keyframes appear {
+      from { opacity: 0; transform: translateY(7px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @media (max-width: 520px) {
+      body { padding: 8px; }
+      .scene { min-height: 300px; aspect-ratio: 3 / 2; background-size: auto 100%; }
+      .astolfo { left: 28%; bottom: 6%; height: 66%; max-width: 46%; }
+      .bubble { left: 43%; top: 24%; max-width: 54%; padding: 10px 13px; font-size: clamp(15px, 5vw, 24px); border-width: 2px; }
+      .bubble::after { left: 15px; bottom: -13px; width: 19px; height: 19px; border-width: 2px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .bubble { animation: none; }
+    }
+  </style>
+</head>
+<body>
+  <main class="scene" aria-label="Astolfo greeting you">
+    <img class="astolfo" src="./astolfo.png" alt="Astolfo smiling and waving">
+    <div class="bubble" id="greeting" role="status" aria-live="polite">Hello!</div>
+  </main>
+  <script>
+    function greetingForLocalTime(date) {
+      const hour = date.getHours();
+      if (hour >= 5 && hour < 12) return "Good morning!";
+      if (hour >= 12 && hour < 17) return "Good afternoon!";
+      if (hour >= 17 && hour < 21) return "Good evening!";
+      return "Good night!";
+    }
+
+    const greeting = document.getElementById("greeting");
+    function refreshGreeting() {
+      greeting.textContent = greetingForLocalTime(new Date());
+    }
+    refreshGreeting();
+    window.setInterval(refreshGreeting, 60_000);
+  </script>
+</body>
+</html>
