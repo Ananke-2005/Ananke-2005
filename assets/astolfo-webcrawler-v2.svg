@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 480" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 480" role="img" aria-labelledby="title desc">
   <title id="title">Astolfo web crawler</title>
   <desc id="desc">A monochrome Astolfo pixel character crawls across a geometric spider web with a segmented centipede trail.</desc>
   <defs>
@@ -37,7 +37,7 @@
         <circle cx="60" cy="32" r="8"/>
       </g>
     </g>
-    <image href="https://raw.githubusercontent.com/Ananke-2005/Ananke-2005/main/assets/astolfo-clean-frame.png" x="-100" y="-205" width="200" height="333" preserveAspectRatio="xMidYMax meet" style="image-rendering:pixelated"/>
+    <image xlink:href="https://raw.githubusercontent.com/Ananke-2005/Ananke-2005/main/assets/astolfo-clean-frame.png" x="-100" y="-205" width="200" height="333" preserveAspectRatio="xMidYMax meet" style="image-rendering:pixelated"/>
   </g>
 
   <rect x="458" y="410" width="284" height="28" rx="4" fill="#070907" stroke="#eef5f0"/>
